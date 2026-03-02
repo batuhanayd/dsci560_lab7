@@ -22,7 +22,44 @@ dsci560_lab7/
 
 - **ThingsBoard** on an EC2 instance (Owntracks apps sending HTTP telemetry to ThingsBoard).
 - **Python 3** with: `pandas`, `requests`, `geopy` (for `rename_for_zones.py`).
-- **Environment variables** for `risk_alert.py`: `SENDER_EMAIL`, `SENDER_PASSWORD` (e.g. Gmail app password).
+- **Environment variables** for `risk_alert.py`: `SENDER_EMAIL`, `SENDER_PASSWORD` (see below).
+
+## Gmail & Environment Variables
+
+`risk_alert.py` sends email alerts using SMTP. For Gmail, use an [App Password](https://support.google.com/accounts/answer/185833), not your normal account password.
+
+Set these environment variables **before** running `risk_alert.py`:
+
+### Windows (PowerShell)
+
+For the current terminal session:
+
+```powershell
+$env:SENDER_EMAIL = "your-email@gmail.com"
+$env:SENDER_PASSWORD = "your-app-password"
+
+python risk_alert.py
+```
+
+To set them permanently (User-level):
+
+```powershell
+[System.Environment]::SetEnvironmentVariable("SENDER_EMAIL", "your-email@gmail.com", "User")
+[System.Environment]::SetEnvironmentVariable("SENDER_PASSWORD", "your-app-password", "User")
+```
+
+Restart your terminal/IDE after setting them permanently.
+
+### Mac / Linux (Bash)
+
+```bash
+export SENDER_EMAIL="your-email@gmail.com"
+export SENDER_PASSWORD="your-app-password"
+
+python risk_alert.py
+```
+
+(No spaces around `=`.)
 
 ## Quick Usage
 

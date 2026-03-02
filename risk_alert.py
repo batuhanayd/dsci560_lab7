@@ -45,7 +45,7 @@ high_risk_zones = [
     {'name': 'Sawtelle', 'lat': 34.05, 'lon': -118.46, 'radius_m': 700}, 
     {'name': 'Lincoln Heights', 'lat': 34.06, 'lon': -118.2, 'radius_m': 700},
     {'name': 'Los Angeles', 'lat': 33.96, 'lon': -118.27, 'radius_m': 700},
-    {'name': 'test', 'lat': 34.03, 'lon': -118.28, 'radius_m': 700},
+    {'name': 'USC Village', 'lat': 34.03, 'lon': -118.28, 'radius_m': 700},
     ]
 
 # set the polling interval to check menber's location (60 seconds)
